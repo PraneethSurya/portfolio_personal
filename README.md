@@ -9,20 +9,20 @@ One page in plain HTML, CSS and JavaScript. No framework, no build step, no trac
 | File | What it holds |
 |---|---|
 | `index.html` | All the text on the page, and the shapes of the pictures and charts |
-| `css/site.css` | Colors, type and layout. The colors are at the top. |
-| `js/site.js` | Menu, tabs, dashboard viewer and the small arrival animations |
-| `assets/img/` | The portrait, the hills and mist, and the dashboard pictures |
-| `assets/fonts/` | The typeface |
+| `site.css` | Colors, type and layout. The colors are at the top. |
+| `site.js` | Menu, tabs, dashboard viewer and the small arrival animations |
+| `.webp`, `.svg`, `.png` and `.jpg` files | The portrait, the hills and mist, and the dashboard pictures |
+| `.woff2` files | The typeface |
 
 ## Common changes
 
-- **Resume:** save it as `assets/resume.pdf`. The Resume links appear by themselves once the file is there.
+- **Resume:** save it as `resume.pdf`. The Resume links appear by themselves once the file is there.
 - **Target tools:** in the `work` section, each tool is an `<article>` with a title, a picture and a list: the problem, what I built, business impact, built with.
 - **Skills:** the `skills` section is a plain list. Copy one `<li>` to add a tool.
 - **Jobs and education:** each tab is a `<section>` near the end of `index.html`: `experience`, `education`. Copy one `<li>` to add an entry.
 - **Certificates:** in the `certificates` section, copy one `<li>` into the right list. Use `<a href="...">` around the name if there is a public link, or `<b>` if there isn't.
-- **New dashboard:** add `name.webp` (up to 1800 px wide) and `name-small.webp` (860 px wide) to `assets/img`, then copy one `<section>` inside `theatre`. The list on the left builds itself.
-- **Photo:** `assets/img/portrait.webp` is a square picture with a see-through background. The sun behind it is drawn in `css/site.css`, under `.sun`.
+- **New dashboard:** add `name.webp` (up to 1800 px wide) and `name-small.webp` (860 px wide), then copy one `<section>` inside `theatre`. The list on the left builds itself.
+- **Photo:** `portrait.webp` is a square picture with a see-through background. The sun behind it is drawn in `site.css`, under `.sun`.
 - **Preview on your computer:** run `python -m http.server` in this folder and open http://localhost:8000.
 
 ## Where the figures come from
@@ -42,4 +42,4 @@ These are all public practice datasets. The `work` section describes real tools 
 
 ## Credits
 
-Typefaces: [Anek](https://github.com/EkType/Anek) by Ek Type (Latin, Telugu, Devanagari and Kannada), under the SIL Open Font License (`assets/fonts/OFL.txt`).
+Typefaces: [Anek](https://github.com/EkType/Anek) by Ek Type (Latin, Telugu, Devanagari and Kannada), under the SIL Open Font License (`OFL.txt`).
